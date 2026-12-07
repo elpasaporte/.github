@@ -1,4 +1,6 @@
-# elpasaporte
+# El Pasaporte
+
+![El Pasaporte logo: a passport with a key on its cover](https://raw.githubusercontent.com/elpasaporte/.github/main/brand/logo.svg)
 
 _El pasaporte_ is Spanish for "the passport": one password store that travels with you to every device.
 
