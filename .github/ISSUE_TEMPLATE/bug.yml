@@ -1,0 +1,58 @@
+name: Bug report
+description: Something does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Never paste a key, a password, a store entry, a real `.gpg-id`, or a log from a real store. Report a security problem through the repository's Security tab, not here.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The steps, with a throwaway key and a throwaway store if the store matters.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release or the commit.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: The device, the operating system and its version, and the browser if it matters.
+    validations:
+      required: true
+  - type: input
+    id: gopass
+    attributes:
+      label: gopass version
+      description: The output of `gopass version` on the desktop, if a desktop is involved.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Only from a throwaway store. Remove anything private first.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This report has no key, password, store entry, or log from a real store.
+          required: true
