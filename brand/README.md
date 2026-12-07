@@ -9,7 +9,7 @@ The logo is a passport with a key on its cover, in the org's indigo-to-cyan grad
 | `app-icon-1024.png` | The iPhone app icon (iOS masks the corners); the Mac app icon is the same art inside macOS's rounded square |
 | `social-preview.svg`, `social-preview.png` | The social preview image of each repository (1280 × 640) |
 
-passwords-droid and reloj keep their own launcher icon.
+pasaporte-android draws `logo.svg` as its adaptive launcher icon (vector drawables on the night blue of the avatar). reloj keeps its own launcher icon.
 
 ```bash
 rsvg-convert -w 512 -h 512 avatar.svg -o avatar.png

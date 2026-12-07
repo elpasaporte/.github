@@ -10,13 +10,13 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
 
 | Repository | What it is |
 | --- | --- |
-| [passwords-droid](https://github.com/elpasaporte/passwords-droid) | The Android client: sync over SSH, OpenPGP, autofill, and passkeys through Credential Manager. |
+| [pasaporte-android](https://github.com/elpasaporte/pasaporte-android) | The Android client: sync over SSH, OpenPGP, autofill, and passkeys through Credential Manager. |
 | [puente](https://github.com/elpasaporte/puente) | The browser extension, a fork of gopassbridge with passkeys and a glass design. |
 | [compartir](https://github.com/elpasaporte/compartir) | Share links: a static page that opens a secret encrypted with age for one reader. |
-| [formato](https://github.com/elpasaporte/formato) | The gopass passkey test vectors, made by gopass's own code, that passwords-droid and puente test against. |
+| [formato](https://github.com/elpasaporte/formato) | The gopass passkey test vectors, made by gopass's own code, that pasaporte-android and puente test against. |
 | [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac) | The macOS AutoFill provider: passwords and passkeys from gopass in Safari and every Mac app. |
 | [pasaporte-linux](https://github.com/elpasaporte/pasaporte-linux) | The Linux app (GTK 4): search the store, copy passwords and TOTP codes, see passkeys. |
-| [reloj](https://github.com/elpasaporte/reloj) | TOTP codes on a Wear OS watch, sent from passwords-droid. |
+| [reloj](https://github.com/elpasaporte/reloj) | TOTP codes on a Wear OS watch, sent from pasaporte-android. |
 | [revisor](https://github.com/elpasaporte/revisor) | An audit of the whole store: weak, reused, leaked and old passwords, and entries without TOTP. |
 | [respaldo](https://github.com/elpasaporte/respaldo) | A printed recovery kit for the GPG key: paperkey text, QR codes and a restore procedure. |
 | [pasaporte-ios](https://github.com/elpasaporte/pasaporte-ios) | The iPhone app with AutoFill, on the same Swift core as pasaporte-mac. |
@@ -34,7 +34,7 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
                                      |
        +-----------------+-----------+-----------+-----------------+
        |                 |                       |                 |
-  passwords-droid   pasaporte-mac         pasaporte-linux        puente
+  pasaporte-android   pasaporte-mac         pasaporte-linux        puente
      (phone)          (macOS)                (Linux)            (browser)
        |
      reloj (watch)
