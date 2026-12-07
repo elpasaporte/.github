@@ -11,14 +11,19 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
 | [passwords-droid](https://github.com/elpasaporte/passwords-droid) | The Android client: sync over SSH, OpenPGP, autofill, and passkeys through Credential Manager. |
 | [puente](https://github.com/elpasaporte/puente) | The browser extension, a fork of gopassbridge with passkeys and a glass design. |
 | [compartir](https://github.com/elpasaporte/compartir) | Share links: a static page that opens a secret encrypted with age for one reader. |
-| [formato](https://github.com/elpasaporte/formato) | The written format of the store: entries, `.gpg-id`, passkeys, and commit messages. |
-| [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac) | The macOS app. |
-| [pasaporte-linux](https://github.com/elpasaporte/pasaporte-linux) | The Linux app. |
-| [reloj](https://github.com/elpasaporte/reloj) | One-time codes on the watch. |
-| [revisor](https://github.com/elpasaporte/revisor) | A health check of the store: weak, reused, and old passwords. |
-| [respaldo](https://github.com/elpasaporte/respaldo) | Encrypted backups of the store. |
-| [homebrew-tap](https://github.com/elpasaporte/homebrew-tap) | The Homebrew tap that installs the desktop tools. |
-| [elpasaporte.github.io](https://github.com/elpasaporte/elpasaporte.github.io) | The website. |
+| [formato](https://github.com/elpasaporte/formato) | The gopass passkey test vectors, made by gopass's own code, that passwords-droid and puente test against. |
+| [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac) | The macOS AutoFill provider: passwords and passkeys from gopass in Safari and every Mac app. |
+| [pasaporte-linux](https://github.com/elpasaporte/pasaporte-linux) | The Linux app (GTK 4): search the store, copy passwords and TOTP codes, see passkeys. |
+| [reloj](https://github.com/elpasaporte/reloj) | TOTP codes on a Wear OS watch, sent from passwords-droid. |
+| [revisor](https://github.com/elpasaporte/revisor) | An audit of the whole store: weak, reused, leaked and old passwords, and entries without TOTP. |
+| [respaldo](https://github.com/elpasaporte/respaldo) | A printed recovery kit for the GPG key: paperkey text, QR codes and a restore procedure. |
+| [pasaporte-ios](https://github.com/elpasaporte/pasaporte-ios) | The iPhone app with AutoFill, on the same Swift core as pasaporte-mac. |
+| [tienda](https://github.com/elpasaporte/tienda) | The F-Droid repository, so the phone and the watch update themselves. |
+| [vigia](https://github.com/elpasaporte/vigia) | A GitHub Action that checks a store repository on each push: recipients, no plaintext. |
+| [herencia](https://github.com/elpasaporte/herencia) | Emergency access: the recovery kit split into K-of-N Shamir shares for trusted people. |
+| [mudanza](https://github.com/elpasaporte/mudanza) | Import from Bitwarden, 1Password, Apple, Google and FIDO CXF, passkeys included. |
+| [homebrew-tap](https://github.com/elpasaporte/homebrew-tap) | The Homebrew tap for the desktop tools and the extension's native-messaging setup. |
+| [elpasaporte.github.io](https://github.com/elpasaporte/elpasaporte.github.io) | The website, with install steps and the privacy policy. |
 
 ## How they fit together
 
