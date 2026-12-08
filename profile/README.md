@@ -12,6 +12,7 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
 | --- | --- |
 | [pasaporte-android](https://github.com/elpasaporte/pasaporte-android) | The Android client: sync over SSH, OpenPGP, autofill, and passkeys through Credential Manager. |
 | [puente](https://github.com/elpasaporte/puente) | The browser extension, a fork of gopassbridge with passkeys and a glass design. |
+| [pilar](https://github.com/elpasaporte/pilar) | puente's native-messaging host: gopass-jsonapi with the folder icons of the store. |
 | [compartir](https://github.com/elpasaporte/compartir) | Share links: a static page that opens a secret encrypted with age for one reader. |
 | [formato](https://github.com/elpasaporte/formato) | The gopass passkey test vectors, made by gopass's own code, that pasaporte-android and puente test against. |
 | [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac) | The macOS AutoFill provider: passwords and passkeys from gopass in Safari and every Mac app. |
@@ -36,8 +37,8 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
        |                 |                       |                 |
   pasaporte-android   pasaporte-mac         pasaporte-linux        puente
      (phone)          (macOS)                (Linux)            (browser)
-       |
-     reloj (watch)
+       |                                                            |
+     reloj (watch)                                             pilar (host)
 
   formato   describes the store that every client reads and writes
   revisor   reads the store and reports on its health
