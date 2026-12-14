@@ -26,6 +26,7 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
 | [herencia](https://github.com/elpasaporte/herencia) | Emergency access: the recovery kit split into K-of-N Shamir shares for trusted people. |
 | [mudanza](https://github.com/elpasaporte/mudanza) | Import from Bitwarden, 1Password, Apple, Google and FIDO CXF, passkeys included. |
 | [homebrew-tap](https://github.com/elpasaporte/homebrew-tap) | The Homebrew tap for the desktop tools and the extension's native-messaging setup. |
+| [habilidad](https://github.com/elpasaporte/habilidad) | A Claude Code skill for gopass: passwords and EFF diceware passphrases, recipients, sync and folder icons. |
 | [elpasaporte.github.io](https://github.com/elpasaporte/elpasaporte.github.io) | The website, with install steps and the privacy policy. |
 
 ## How they fit together
@@ -44,6 +45,7 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
   revisor   reads the store and reports on its health
   respaldo  copies the store, still encrypted, to a second place
   compartir opens a single secret that a client shared as a link
+  habilidad teaches Claude Code to work on the store
 ```
 
 The store stays the one source of truth. No tool keeps a second copy of a secret in plain text, and no tool needs a server of its own: Git carries every change, and OpenPGP keeps every entry readable only by the keys in its `.gpg-id`.
