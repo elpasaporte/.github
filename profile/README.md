@@ -6,6 +6,14 @@ _El pasaporte_ is Spanish for "the passport": one password store that travels wi
 
 elpasaporte is a family of open-source tools around one [gopass](https://www.gopass.pw/) password store. The store is a private Git repository of entries encrypted with OpenPGP, in the format of [`pass`](https://www.passwordstore.org/) and gopass. Every tool here reads and writes that same store, with the same `.gpg-id` rules and the same commit messages as gopass on the desktop, so a change made on any device reads the same in `git log`.
 
+## Install
+
+- **Browser:** puente for [Firefox](https://addons.mozilla.org/firefox/addon/puente-gopass/), [Chrome](https://chromewebstore.google.com/detail/puente/dcfljialplggfhjgbpjgkmdidipijddc) and [Edge](https://microsoftedge.microsoft.com/addons/detail/puente/odokaiomapelokcpchbfmhhjmkgddlej), with its host from Homebrew: `brew install elpasaporte/tap/puente-host`.
+- **Android and Wear OS:** Pasaporte and reloj from the [F-Droid repository](https://elpasaporte.github.io/tienda/repo/), or the APK from the [releases](https://github.com/elpasaporte/pasaporte-android/releases/latest).
+- **Claude Code:** `claude plugin marketplace add elpasaporte/habilidad`, then `claude plugin install pasaporte@habilidad`.
+
+The [website](https://elpasaporte.github.io/install.html) has every step.
+
 ## Repositories
 
 | Repository | What it is |
@@ -27,6 +35,7 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
 | [mudanza](https://github.com/elpasaporte/mudanza) | Import from Bitwarden, 1Password, Apple, Google and FIDO CXF, passkeys included. |
 | [homebrew-tap](https://github.com/elpasaporte/homebrew-tap) | The Homebrew tap for the desktop tools and the extension's native-messaging setup. |
 | [habilidad](https://github.com/elpasaporte/habilidad) | A Claude Code skill for gopass: passwords and EFF diceware passphrases, recipients, sync and folder icons. |
+| [demo-store](https://github.com/elpasaporte/demo-store) | A store of fake entries for the screenshots and for the app stores' reviewers. |
 | [elpasaporte.github.io](https://github.com/elpasaporte/elpasaporte.github.io) | The website, with install steps and the privacy policy. |
 
 ## How they fit together
@@ -43,7 +52,7 @@ elpasaporte is a family of open-source tools around one [gopass](https://www.gop
 
   formato   describes the store that every client reads and writes
   revisor   reads the store and reports on its health
-  respaldo  copies the store, still encrypted, to a second place
+  respaldo  prints a recovery kit for the key that opens the store
   compartir opens a single secret that a client shared as a link
   habilidad teaches Claude Code to work on the store
 ```
