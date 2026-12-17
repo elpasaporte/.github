@@ -32,6 +32,7 @@ The [website](https://elpasaporte.github.io/install.html) has every step.
 | [tienda](https://github.com/elpasaporte/tienda) | The F-Droid repository, so the phone and the watch update themselves. |
 | [vigia](https://github.com/elpasaporte/vigia) | A GitHub Action that checks a store repository on each push: recipients, no plaintext. |
 | [herencia](https://github.com/elpasaporte/herencia) | Emergency access: the recovery kit split into K-of-N Shamir shares for trusted people. |
+| [llavero](https://github.com/elpasaporte/llavero) | Secrets and SSH keys bound to one Mac's Secure Enclave, opened with Touch ID. |
 | [mudanza](https://github.com/elpasaporte/mudanza) | Import from Bitwarden, 1Password, Apple, Google and FIDO CXF, passkeys included. |
 | [homebrew-tap](https://github.com/elpasaporte/homebrew-tap) | The Homebrew tap for the desktop tools and the extension's native-messaging setup. |
 | [habilidad](https://github.com/elpasaporte/habilidad) | A Claude Code skill for gopass: passwords and EFF diceware passphrases, recipients, sync and folder icons. |
@@ -54,6 +55,7 @@ The [website](https://elpasaporte.github.io/install.html) has every step.
   revisor   reads the store and reports on its health
   respaldo  prints a recovery kit for the key that opens the store
   compartir opens a single secret that a client shared as a link
+  llavero   keeps what must stay on one Mac in its Secure Enclave
   habilidad teaches Claude Code to work on the store
 ```
 
